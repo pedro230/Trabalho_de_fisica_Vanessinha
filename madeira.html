@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fogueira - Lupa e Foco</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrap">
+        <nav class="navbar">
+            <a href="explicacao.html">Explicação</a>
+            <a href="index.html">Jogo das Formigas</a>
+            <a href="madeira.html" class="active">Jogo da Madeira</a>
+        </nav>
+        <h1>Experimento: Fogueira acendendo com a lupa</h1>
+        <p>Arraste a lupa. Segure o clique para concentrar luz. Mantenha o foco no centro da fogueira: o aquecimento é mais lento para acender.</p>
+        <div class="controls">
+            <button id="restart">Reiniciar</button>
+            <span class="small">Clique e segure para aquecer; o foco acende a madeira.</span>
+        </div>
+        <canvas id="game" width="800" height="800"></canvas>
+        <div class="footer">
+            Os raios paralelos do Sol sofrem <b>refração</b> na lente convergente e se concentram no <b>foco</b>. A energia luminosa concentrada aquece gradualmente a lenha; aqui a ignição é propositalmente <b>mais lenta</b> para simular a dificuldade real de acender uma fogueira.
+        </div>
+    </div>
+    <script src="wood.js"></script>
+</body>
+ </html>
+
+

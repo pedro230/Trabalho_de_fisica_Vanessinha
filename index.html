@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fisica - Lupa + Raio vs Formigas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrap">
+        <nav class="navbar">
+            <a href="explicacao.html">Explicação</a>
+            <a href="index.html" class="active">Jogo das Formigas</a>
+            <a href="madeira.html">Jogo da Madeira</a>
+        </nav>
+        <h1>Experimento: Lupa + raios do Sol concentrando no foco</h1>
+        <p>Arraste a lupa com o mouse. Segure para aquecer (maior foco). <b>Clique</b> em cima das formigas quando estiverem <b>dentro da região focal</b> para ganhar pontos.</p>
+        <div class="controls">
+            <button id="restart">Reiniciar</button>
+            <span class="small">Dica: mantenha pressionado para aquecer e soltar o raio.</span>
+            <label class="control">
+                Quantidade: <input id="antCount" type="range" min="10" max="500" step="10" value="28"> <span id="antCountValue">28</span>
+            </label>
+            <label class="control">
+                <input id="infiniteMode" type="checkbox" checked> Infinitas (mantém a população)
+            </label>
+        </div>
+        <canvas id="game" width="800" height="800"></canvas>
+        <div class="footer">
+            Ao atravessar a <b>lente convergente</b>, os raios paralelos do Sol mudam de direção (refração) e se encontram no <b>foco</b>. A energia concentrada aumenta a intensidade de luz e calor em uma área pequena, elevando a temperatura local. Assim, ao posicionar a lente e manter por tempo suficiente, o foco aquece mais a região. Aqui, você pontua ao clicar em formigas que estejam dentro desta área focal iluminada.
+            <br><br>
+            Alunos: <b>Pedro L</b>, <b>Felipe T</b>, <b>João G</b>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
